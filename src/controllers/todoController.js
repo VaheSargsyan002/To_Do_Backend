@@ -144,7 +144,9 @@ const updateTodoItem = (req, res) => {
       description: updatedTodo.description,
     });
   } catch (error) {
-    res.status(500).json({ message: "Server error", error: error.message });
+    res
+      .status(500)
+      .json({ message: "Server error exist", error: error.message });
   }
 };
 
